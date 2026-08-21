@@ -4,6 +4,8 @@
 
 You know how someone uploads a whole album to YouTube, and a commenter drops the track times and names underneath? Waffle turns exactly that into individual MP3 files: point it at an MP3, paste the tracklist, and it cuts one file per track with FFmpeg.
 
+![Waffle Audio Track Splitter screenshot](https://katianie.com/images/WaffleAudioTrackSplitter.png)
+
 ### 📖 Download
 
 - **[Download (Windows)](https://katianie.com/Install/WaffleAudioTrackSplitter.zip)** — a packaged build (bundles FFmpeg).
