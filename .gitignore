@@ -1,0 +1,29 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+
+# Generated documentation (regenerate from the Doxyfile)
+Documentation/
+*Documentation/html/
+doxygen_warnings.log
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
